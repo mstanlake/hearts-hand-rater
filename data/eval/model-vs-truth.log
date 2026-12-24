@@ -1,0 +1,8 @@
+Re-scoring 200 cases from data/eval/truth-house.json (sims by ismcts:1000, 300 deals) with model 2026-12-21-L20000
+
+stage      n     model MAE  within ±1  bias formula MAE  within ±1  blend MAE  quick-sim MAE  sim SE
+dealt      60        0.89       65%   0.21        1.15       53%       0.98           0.87    0.35
+passed     60        0.76       68%  -0.03        1.23       52%       0.92           0.74    0.38
+received   60        0.99       62%  -0.00        1.65       38%       1.26           1.03    0.36
+hold       20        0.90       75%   0.60        1.17       50%       0.99           0.85    0.34
+all       200        0.88       66%   0.11        1.33       48%       1.05           0.88    0.36

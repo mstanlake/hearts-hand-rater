@@ -1,0 +1,4 @@
+30 hands: value of the void-creating pass vs the best non-void pass (negative = void is better), mean score incl. control
+  truth  mean -1.00  agrees with truth on direction 30/30  correlation 1.00
+  live   mean -0.87  agrees with truth on direction 19/30  correlation 0.87
+  quick  mean -0.45  agrees with truth on direction 25/30  correlation 0.88

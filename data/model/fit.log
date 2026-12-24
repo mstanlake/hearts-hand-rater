@@ -1,0 +1,40 @@
+Correction layer: 6000 paired labels from data/raw/labels-hifi.jsonl
+Loaded 50000 labels for 20000 hands from data/raw/labels.jsonl
+
+[dealt] 13500 train / 1500 test hands
+  model: expected points
+  model: Q♠ risk
+  model: control odds
+  model: exposure
+  model: range low
+  model: range high
+  correction layer trained on 1575 paired hands
+  formula terms: avgRank, lowSpades, lowHearts, highLoad, midHearts, has2c, heartsNoLow, shortMinorHigh, qsBare, spadeLen, longSuit, aces, akWithQ, minorVoid
+  vs quick-bot labels (held out): avg error 0.45 (92% within ±1), label noise SE 0.13
+  vs search-bot labels (225 held out, label SE 0.43): model 0.63 (80% within ±1), without correction 0.71, formula 0.89
+
+[passed] 13500 train / 1500 test hands
+  model: expected points
+  model: Q♠ risk
+  model: control odds
+  model: exposure
+  model: range low
+  model: range high
+  correction layer trained on 1575 paired hands
+  formula terms: avgRank, lowSpades, lowHearts, midHearts, longSuit, heartsNoLow, has2c, highLoad, qsBare, shortMinorHigh, passedHighHearts, passedQs, passProtect, voidable
+  vs quick-bot labels (held out): avg error 0.43 (92% within ±1), label noise SE 0.14
+  vs search-bot labels (225 held out, label SE 0.46): model 0.59 (82% within ±1), without correction 0.75, formula 1.09
+
+[received] 18000 train / 2000 test hands
+  model: expected points
+  model: Q♠ risk
+  model: control odds
+  model: exposure
+  model: range low
+  model: range high
+  correction layer trained on 2100 paired hands
+  formula terms: avgRank, shortest, heartsNoLow, lowSpades, heartLen, qsBare, shortMinorHigh, has2c, highHearts, longSuit, akWithQ, spadeLen, highLoad, qsShort
+  vs quick-bot labels (held out): avg error 0.63 (81% within ±1), label noise SE 0.13
+  vs search-bot labels (300 held out, label SE 0.44): model 0.95 (64% within ±1), without correction 1.17, formula 1.30
+
+Wrote data/model/model.json

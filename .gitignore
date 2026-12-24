@@ -1,0 +1,8 @@
+node_modules/
+/dist/
+data/raw/
+build/
+web/dist/*
+!web/dist/index.html
+infra/cdk.out/
+.DS_Store

@@ -1,0 +1,16 @@
+{
+  "_comment": "Hearts house rules. Every rule the engine enforces is set here; bots read rules only through the engine.",
+  "passCount": 3,
+  "passRotation": ["left", "right", "across", "hold"],
+  "firstLeadCard": "2C",
+  "heartsMustBeBroken": true,
+  "queenOfSpadesLeadRequiresBroken": true,
+  "queenOfSpadesBreaksHearts": false,
+  "noPointsOnFirstTrick": true,
+  "heartPoints": 1,
+  "queenOfSpadesPoints": 13,
+  "control": {
+    "enabled": true,
+    "scoring": "othersTake26"
+  }
+}

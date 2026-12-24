@@ -1,0 +1,23 @@
+{
+  "name": "hearts-analyser",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hearts hand difficulty rater: rules engine, bots, simulation and scoring, with a single-file web app",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "hearts": "node dist/src/cli/main.js",
+    "dev": "npm --prefix web run dev",
+    "build:web": "npm --prefix web run build",
+    "preview": "npm run build:web && npm --prefix web run preview",
+    "setup": "npm install && npm --prefix web install && npm --prefix infra install",
+    "synth": "npm run build:web && npm --prefix infra run synth",
+    "diff": "npm run build:web && npm --prefix infra run diff",
+    "deploy": "npm run build:web && npm --prefix infra run deploy"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

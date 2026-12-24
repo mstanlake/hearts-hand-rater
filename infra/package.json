@@ -1,0 +1,24 @@
+{
+  "name": "hearts-infra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "synth": "cdk synth --strict --quiet",
+    "diff": "cdk diff",
+    "deploy": "cdk deploy --all",
+    "destroy": "cdk destroy --all",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.279.0",
+    "cdk-nag": "^3.1.0",
+    "constructs": "^10.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "aws-cdk": "^2.1151.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
