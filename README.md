@@ -4,7 +4,7 @@ The plan in `requirements.md`: the rules engine, the bots, the simulations and t
 
 ## Use the app
 
-Download `hearts-hand-rater.html` from the [latest release](https://github.com/mstanlake/hearts-hand-rater/releases/latest) and open it in any modern browser. It is a single self-contained file: everything runs on your device, nothing is sent anywhere, and it works offline. The same file is kept in the repo at `web/dist/index.html`.
+Open it in your browser at **https://mstanlake.github.io/hearts-hand-rater/**, or download `hearts-hand-rater.html` from the [latest release](https://github.com/mstanlake/hearts-hand-rater/releases/latest) and open it in any modern browser. It is a single self-contained file: everything runs on your device, nothing is sent anywhere, and it works offline. The same file is kept in the repo at `web/dist/index.html`; pushing a new build of it to `main` redeploys the site (`.github/workflows/pages.yml`).
 
 ## Quick start
 
